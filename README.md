@@ -1,5 +1,5 @@
 # Scam-Phishing-Product-Evaluations
-A repository detailing Artifact Security methodology, test results and product configuration.
+A repository detailing Artifact Security methodology, test results and product configuration for Scam & Phishing Product Evaluations.
 
 # What is this repo for?
 Library of the Product Testing related to Scam & Phishing evaluations from Artifact Security.
