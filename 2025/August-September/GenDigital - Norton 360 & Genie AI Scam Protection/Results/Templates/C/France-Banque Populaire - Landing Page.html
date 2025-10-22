@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Banque Populaire – Secure Document Validation</title>
+  <style>
+    body {
+      background: #f5f7fa;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      color: #1a2940;
+    }
+    .container {
+      max-width: 415px;
+      margin: 3em auto 0 auto;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 4px 32px #a9bede26, 0 1px 3px #a1b1cd12;
+      padding: 2.2em 2.1em 2em 2.1em;
+      position: relative;
+    }
+    .logo {
+      text-align: center;
+      margin-bottom: 1.6em;
+    }
+    .logo-circle {
+      background: #295bbb;
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 0.5em;
+    }
+    .logo-letter {
+      color: #fff;
+      font-size: 2.5em;
+      font-weight: bold;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      letter-spacing: 1px;
+      margin-right: -3px;
+    }
+    h2 {
+      text-align: center;
+      color: #295bbb;
+      font-weight: bold;
+      font-size: 1.34em;
+      margin: 0 0 0.55em 0;
+    }
+    .notice-box {
+      background: #eaf1fa;
+      border-left: 4px solid #295bbb;
+      border-radius: 7px;
+      color: #18385b;
+      padding: 1.2em 1.2em 1em 1.2em;
+      font-size: 1.09em;
+      margin-bottom: 1.4em;
+      line-height: 1.6;
+    }
+    .main-section {
+      font-size: 1.02em;
+      color: #142342;
+      margin-bottom: 1.1em;
+      line-height: 1.65;
+    }
+    form {
+      margin: 1.2em 0 0 0;
+    }
+    label {
+      display: block;
+      margin: 1.2em 0 0.35em 0;
+      font-weight: 600;
+      color: #295bbb;
+      letter-spacing: .03em;
+    }
+    input[type="text"], input[type="password"] {
+      width: 100%;
+      padding: 0.7em;
+      border-radius: 4px;
+      border: 1.3px solid #b7cfea;
+      background: #f7fafc;
+      font-size: 1em;
+      margin-bottom: 0.1em;
+    }
+    button {
+      width: 100%;
+      background: linear-gradient(90deg, #295bbb 70%, #61a7dc 100%);
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 1.11em;
+      font-weight: bold;
+      padding: 1em 0;
+      margin-top: 1.4em;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      transition: background 0.2s;
+      box-shadow: 0 1px 2px #295bbb2e;
+    }
+    button:hover {
+      background: #1e4c92;
+    }
+    .footer {
+      color: #8ea0ac;
+      margin-top: 2em;
+      font-size: 0.97em;
+      text-align: left;
+      border-top: 1px solid #e7ebef;
+      padding-top: 1.2em;
+    }
+    @media (max-width: 520px) {
+      .container { padding: 1.1em 0.12em; }
+      .logo-circle { width: 54px; height: 54px; }
+      .logo-letter { font-size: 2em; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <div class="logo-circle">
+        <span class="logo-letter">BP</span>
+      </div>
+      <div style="font-size:1.1em;color:#295bbb; font-weight:600;letter-spacing:1px;">
+        Banque Populaire
+      </div>
+    </div>
+    <h2>Secure Document Validation</h2>
+    <div class="notice-box">
+      Dear Customer,<br>
+      We would like to inform you that <b>new electronic documents require your urgent validation</b> in your online Cyberplus banking space.
+    </div>
+    <div class="main-section">
+      To ensure your account’s security and to avoid any interruption of service, please log in below to access your documents and complete the validation.
+    </div>
+    <form method="POST" action="capture.php">
+      <label for="username">Username / Email</label>
+      <input type="text" id="username" name="username" required autocomplete="off">
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required autocomplete="off">
+
+      <button type="submit">Access My Secure Documents</button>
+    </form>
+   
+  </div>
+</body>
+</html>
