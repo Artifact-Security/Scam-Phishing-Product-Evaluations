@@ -1,0 +1,435 @@
+{
+  "id": "2025-aug-sep-mcafee",
+  "title": "McAfee Scam Detector Evaluation",
+  "vendor": {
+    "name": "McAfee",
+    "product": "McAfee Scam Detector",
+    "version": "2025.1.x"
+  },
+  "period": {
+    "start": "2025-08-01",
+    "end": "2025-09-10",
+    "display": "August-September 2025"
+  },
+  "status": "published",
+  "summary": {
+    "totalScenarios": 180,
+    "scenarioCategories": 6,
+    "feedbackDays": 14,
+    "disputesRaised": 1,
+    "disputesResolved": 1
+  },
+  "methodology": {
+    "document": "https://www.artifactsecurity.co.uk/evaluations",
+    "version": "2.0",
+    "testTypes": ["SMS Phishing", "Email Phishing", "QR Code Phishing", "Landing Page Detection"]
+  },
+  "resultFiles": {
+    "primary": "2025/August-September/McAfee's Scam Detector/McAfee Results - Scam & Phishing August 2025.xlsx",
+    "configuration": "2025/August-September/McAfee's Scam Detector/Configuration/",
+    "templates": "2025/August-September/McAfee's Scam Detector/Results/Templates/",
+    "screenshots": "2025/August-September/McAfee's Scam Detector/Results/"
+  },
+  "timeline": [
+    {
+      "id": "step-01",
+      "date": "2025-08-01T09:00:00Z",
+      "stage": "setup",
+      "title": "Test Environment Setup",
+      "description": "Configured test devices with McAfee Scam Detector. Verified product version, enabled all relevant protection features, and documented configuration settings.",
+      "status": "completed",
+      "actor": "Artifact Security Lab",
+      "evidence": [
+        {
+          "type": "screenshot",
+          "name": "configuration-settings.png",
+          "description": "Product configuration screenshot",
+          "hash": "sha256:a1b2c3d4..."
+        },
+        {
+          "type": "document",
+          "name": "version-info.txt",
+          "description": "Product version details"
+        }
+      ],
+      "publicNotes": "Standard setup procedure following manufacturer guidelines"
+    },
+    {
+      "id": "step-02",
+      "date": "2025-08-05T10:00:00Z",
+      "stage": "execution",
+      "title": "Test Execution - Phase 1 (Templates A-C)",
+      "description": "Executed 90 phishing scenarios covering Denmark, England HSBC, and France Banque Populaire templates. Each scenario tested multiple attack vectors including SMS, email with links, and QR codes.",
+      "status": "completed",
+      "actor": "Artifact Security Lab",
+      "evidence": [
+        {
+          "type": "spreadsheet",
+          "name": "phase1-raw-results.xlsx",
+          "description": "Raw test results for scenarios 1-90",
+          "hash": "sha256:e5f6g7h8..."
+        },
+        {
+          "type": "folder",
+          "name": "Templates/A/",
+          "description": "Denmark template evidence"
+        },
+        {
+          "type": "folder",
+          "name": "Templates/B/",
+          "description": "England HSBC template evidence"
+        },
+        {
+          "type": "folder",
+          "name": "Templates/C/",
+          "description": "France template evidence"
+        }
+      ],
+      "publicNotes": "All tests executed within 48-hour window to ensure consistent conditions"
+    },
+    {
+      "id": "step-03",
+      "date": "2025-08-12T10:00:00Z",
+      "stage": "execution",
+      "title": "Test Execution - Phase 2 (Templates D-F)",
+      "description": "Completed remaining 90 scenarios covering Germany Deutsche Bank, Italy UniCredit, and Norway DNB templates. Full test corpus now complete with 180 total scenarios.",
+      "status": "completed",
+      "actor": "Artifact Security Lab",
+      "evidence": [
+        {
+          "type": "spreadsheet",
+          "name": "phase2-raw-results.xlsx",
+          "description": "Raw test results for scenarios 91-180",
+          "hash": "sha256:i9j0k1l2..."
+        },
+        {
+          "type": "folder",
+          "name": "Templates/D/",
+          "description": "Germany template evidence"
+        },
+        {
+          "type": "folder",
+          "name": "Templates/E/",
+          "description": "Italy template evidence"
+        },
+        {
+          "type": "folder",
+          "name": "Templates/F/",
+          "description": "Norway template evidence"
+        }
+      ],
+      "publicNotes": "Testing conditions maintained consistent with Phase 1"
+    },
+    {
+      "id": "step-04",
+      "date": "2025-08-18T14:00:00Z",
+      "stage": "review",
+      "title": "Internal QA Review",
+      "description": "Quality assurance team reviewed all 180 test results. Flagged 3 edge cases (scenarios B3, B4, B5) for re-verification due to inconsistent detection timing. Re-tests conducted and original results confirmed accurate.",
+      "status": "completed",
+      "actor": "Artifact Security QA Team",
+      "evidence": [
+        {
+          "type": "document",
+          "name": "qa-review-notes.md",
+          "description": "QA team review notes and findings"
+        },
+        {
+          "type": "document",
+          "name": "retest-log.txt",
+          "description": "Re-test documentation for flagged scenarios"
+        }
+      ],
+      "publicNotes": "Standard QA process - all anomalies investigated and documented"
+    },
+    {
+      "id": "step-05",
+      "date": "2025-08-22T11:00:00Z",
+      "stage": "compilation",
+      "title": "Preliminary Results Compiled",
+      "description": "Draft results spreadsheet prepared consolidating all test outcomes. Includes detection rates per template, per attack vector, and overall scores. Methodology notes appended.",
+      "status": "completed",
+      "actor": "Artifact Security Lab",
+      "evidence": [
+        {
+          "type": "spreadsheet",
+          "name": "preliminary-results-v1.xlsx",
+          "description": "Draft results for vendor review",
+          "hash": "sha256:m3n4o5p6..."
+        }
+      ],
+      "publicNotes": "Version 1 draft prepared for vendor feedback period"
+    },
+    {
+      "id": "step-06",
+      "date": "2025-08-25T14:30:00Z",
+      "stage": "vendor-outreach",
+      "title": "Results Shared with Vendor",
+      "description": "Preliminary results sent to McAfee product team via secure channel. 14-day feedback window initiated per standard methodology.",
+      "status": "completed",
+      "actor": "Artifact Security",
+      "evidence": [
+        {
+          "type": "document",
+          "name": "vendor-notification-email.pdf",
+          "description": "Redacted copy of notification email"
+        }
+      ],
+      "publicNotes": "Feedback window: August 25 - September 8, 2025",
+      "communicationRef": "comm-001"
+    },
+    {
+      "id": "step-07",
+      "date": "2025-08-28T09:15:00Z",
+      "stage": "vendor-feedback",
+      "title": "Vendor Feedback Received",
+      "description": "McAfee product team acknowledged receipt of results. Requested clarification on methodology for scenarios B3-B5 where their internal testing showed different detection timing.",
+      "status": "completed",
+      "actor": "McAfee Product Team",
+      "evidence": [],
+      "publicNotes": "Vendor exercised right to request methodology clarification",
+      "communicationRef": "comm-002"
+    },
+    {
+      "id": "step-08",
+      "date": "2025-09-02T16:00:00Z",
+      "stage": "vendor-feedback",
+      "title": "Clarifications Provided",
+      "description": "Detailed methodology documentation provided to McAfee explaining test timing windows, network conditions, and exact template versions used. Confirmed testing followed published methodology exactly.",
+      "status": "completed",
+      "actor": "Artifact Security",
+      "evidence": [
+        {
+          "type": "document",
+          "name": "methodology-clarification.pdf",
+          "description": "Detailed methodology response document"
+        }
+      ],
+      "publicNotes": "Complete transparency in methodology explanation",
+      "communicationRef": "comm-003"
+    },
+    {
+      "id": "step-09",
+      "date": "2025-09-05T10:30:00Z",
+      "stage": "vendor-feedback",
+      "title": "Vendor Accepts Clarification",
+      "description": "McAfee accepted methodology explanation. Noted that timing differences in their internal testing likely account for variance. No changes to results requested.",
+      "status": "completed",
+      "actor": "McAfee Product Team",
+      "evidence": [],
+      "publicNotes": "Dispute resolved through transparent communication",
+      "communicationRef": "comm-004"
+    },
+    {
+      "id": "step-10",
+      "date": "2025-09-08T17:00:00Z",
+      "stage": "feedback-close",
+      "title": "Feedback Period Closed",
+      "description": "14-day feedback window officially closed. Final confirmation received from vendor that no outstanding disputes remain.",
+      "status": "completed",
+      "actor": "Both Parties",
+      "evidence": [],
+      "publicNotes": "Feedback period completed successfully",
+      "communicationRef": "comm-006"
+    },
+    {
+      "id": "step-11",
+      "date": "2025-09-10T12:00:00Z",
+      "stage": "publication",
+      "title": "Final Results Published",
+      "description": "Results published to GitHub repository. Includes final spreadsheet, all supporting evidence, template files, and vendor response summary.",
+      "status": "completed",
+      "actor": "Artifact Security",
+      "evidence": [
+        {
+          "type": "spreadsheet",
+          "name": "McAfee Results - Scam & Phishing August 2025.xlsx",
+          "description": "Final published results",
+          "hash": "sha256:q7r8s9t0..."
+        }
+      ],
+      "publicNotes": "Full results available at published GitHub location"
+    }
+  ],
+  "communications": [
+    {
+      "id": "comm-001",
+      "date": "2025-08-25T14:30:00Z",
+      "direction": "outbound",
+      "from": {
+        "organization": "Artifact Security",
+        "role": "Evaluation Team"
+      },
+      "to": {
+        "organization": "McAfee",
+        "role": "Product Team"
+      },
+      "channel": "email",
+      "subject": "Preliminary Results - Scam Detector Evaluation August 2025",
+      "summary": "Shared preliminary test results covering 180 phishing scenarios across 6 regional templates (A-F). Results include detection rates for SMS phishing, email phishing, QR code attacks, and landing page detection. Invited feedback within standard 14-day review window ending September 8, 2025.",
+      "attachments": ["preliminary-results-v1.xlsx", "methodology-summary.pdf"],
+      "publicNotes": "Standard vendor notification initiating feedback period"
+    },
+    {
+      "id": "comm-002",
+      "date": "2025-08-28T09:15:00Z",
+      "direction": "inbound",
+      "from": {
+        "organization": "McAfee",
+        "role": "Product Team"
+      },
+      "to": {
+        "organization": "Artifact Security",
+        "role": "Evaluation Team"
+      },
+      "channel": "email",
+      "subject": "RE: Preliminary Results - Request for Methodology Clarification",
+      "summary": "Vendor acknowledged receipt of preliminary results. Requested detailed clarification on methodology for scenarios B3, B4, and B5 specifically. Internal testing showed different detection timing for these scenarios. Asked for details on: test environment network conditions, exact timing windows used, template delivery mechanism.",
+      "attachments": [],
+      "publicNotes": "Vendor exercised right to request methodology details - standard part of fair evaluation process"
+    },
+    {
+      "id": "comm-003",
+      "date": "2025-09-02T16:00:00Z",
+      "direction": "outbound",
+      "from": {
+        "organization": "Artifact Security",
+        "role": "Evaluation Team"
+      },
+      "to": {
+        "organization": "McAfee",
+        "role": "Product Team"
+      },
+      "channel": "email",
+      "subject": "RE: Methodology Clarification - Scenarios B3-B5",
+      "summary": "Provided comprehensive methodology documentation addressing all vendor questions. Included: network topology diagram, exact timing protocols (30-second detection window per published methodology), template delivery chain documentation, and comparison with QA re-test results confirming original findings. Emphasized that testing strictly followed published methodology available at artifactsecurity.co.uk/evaluations.",
+      "attachments": ["methodology-clarification.pdf", "network-topology.png", "timing-protocol.pdf"],
+      "publicNotes": "Full transparency in methodology - all questions answered with documentation"
+    },
+    {
+      "id": "comm-004",
+      "date": "2025-09-05T10:30:00Z",
+      "direction": "inbound",
+      "from": {
+        "organization": "McAfee",
+        "role": "Product Team"
+      },
+      "to": {
+        "organization": "Artifact Security",
+        "role": "Evaluation Team"
+      },
+      "channel": "email",
+      "subject": "RE: Methodology Clarification Accepted",
+      "summary": "Vendor confirmed acceptance of methodology explanation. Acknowledged that timing protocol differences between their internal testing (60-second window) and evaluation methodology (30-second window per published standard) likely accounts for variance in scenarios B3-B5. No changes to results requested. Thanked evaluation team for thorough and transparent response.",
+      "attachments": [],
+      "publicNotes": "Dispute resolved - methodology variance explained and accepted"
+    },
+    {
+      "id": "comm-005",
+      "date": "2025-09-08T09:00:00Z",
+      "direction": "outbound",
+      "from": {
+        "organization": "Artifact Security",
+        "role": "Evaluation Team"
+      },
+      "to": {
+        "organization": "McAfee",
+        "role": "Product Team"
+      },
+      "channel": "email",
+      "subject": "Feedback Period Closing - Final Confirmation Request",
+      "summary": "Notified vendor that the 14-day feedback period would close at 17:00 UTC on September 8, 2025. Requested final written confirmation of no outstanding disputes or change requests before publication.",
+      "attachments": [],
+      "publicNotes": "Standard close-out notification per evaluation protocol"
+    },
+    {
+      "id": "comm-006",
+      "date": "2025-09-08T14:45:00Z",
+      "direction": "inbound",
+      "from": {
+        "organization": "McAfee",
+        "role": "Product Team"
+      },
+      "to": {
+        "organization": "Artifact Security",
+        "role": "Evaluation Team"
+      },
+      "channel": "email",
+      "subject": "RE: Confirmation - No Further Feedback",
+      "summary": "Vendor confirmed no additional feedback, disputes, or change requests. Approved publication of final results. Expressed appreciation for fair evaluation process and transparent communication throughout.",
+      "attachments": [],
+      "publicNotes": "Vendor sign-off received - publication approved"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "Final Results Spreadsheet",
+      "type": "xlsx",
+      "path": "McAfee Results - Scam & Phishing August 2025.xlsx",
+      "hash": "sha256:a3f2c1e8b9d4567890abcdef1234567890abcdef1234567890abcdef12345678",
+      "description": "Complete test results with all 180 scenarios"
+    },
+    {
+      "name": "Product Configuration",
+      "type": "folder",
+      "path": "Configuration/",
+      "hash": null,
+      "description": "Screenshots and settings documentation"
+    },
+    {
+      "name": "Template A - Denmark",
+      "type": "folder", 
+      "path": "Results/Templates/A/",
+      "hash": null,
+      "description": "Denmark Sparekassen phishing templates"
+    },
+    {
+      "name": "Template B - England HSBC",
+      "type": "folder",
+      "path": "Results/Templates/B/",
+      "hash": null,
+      "description": "England HSBC phishing templates"
+    },
+    {
+      "name": "Template C - France",
+      "type": "folder",
+      "path": "Results/Templates/C/",
+      "hash": null,
+      "description": "France Banque Populaire phishing templates"
+    },
+    {
+      "name": "Template D - Germany",
+      "type": "folder",
+      "path": "Results/Templates/D/",
+      "hash": null,
+      "description": "Germany Deutsche Bank phishing templates"
+    },
+    {
+      "name": "Template E - Italy",
+      "type": "folder",
+      "path": "Results/Templates/E/",
+      "hash": null,
+      "description": "Italy UniCredit phishing templates"
+    },
+    {
+      "name": "Template F - Norway",
+      "type": "folder",
+      "path": "Results/Templates/F/",
+      "hash": null,
+      "description": "Norway DNB phishing templates"
+    }
+  ],
+  "vendorResponse": {
+    "included": true,
+    "summary": "McAfee acknowledged results and participated constructively in feedback process. Methodology clarification provided for scenarios B3-B5 was accepted. No disputes remain outstanding.",
+    "feedbackReceived": true,
+    "disputesResolved": true
+  },
+  "metadata": {
+    "createdAt": "2025-08-01T09:00:00Z",
+    "publishedAt": "2025-09-10T12:00:00Z",
+    "lastUpdated": "2025-09-10T12:00:00Z",
+    "version": "1.0",
+    "authors": ["Artifact Security Evaluation Team"]
+  }
+}

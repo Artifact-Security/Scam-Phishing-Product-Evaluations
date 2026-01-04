@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artifact Security - Transparency Portal</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">🛡️</div>
+                    <div class="logo-text">
+                        <span class="logo-title">Artifact Security</span>
+                        <span class="logo-subtitle">Transparency Portal</span>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <a href="#evaluations" class="nav-link">Evaluations</a>
+                    <a href="#methodology" class="nav-link">Methodology</a>
+                    <a href="https://www.artifactsecurity.co.uk" class="nav-link" target="_blank">Main Site</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Complete Transparency in Security Testing</h1>
+                <p class="hero-subtitle">
+                    See exactly how our test results go from raw data to published reports. 
+                    Every communication, every revision, every step of the process—documented and verifiable.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" id="total-evaluations">3</span>
+                        <span class="stat-label">Evaluations</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="total-scenarios">540+</span>
+                        <span class="stat-label">Test Scenarios</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="total-vendors">3</span>
+                        <span class="stat-label">Vendors Tested</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works">
+            <div class="container">
+                <h2>How Our Transparent Process Works</h2>
+                <div class="process-flow">
+                    <div class="process-step">
+                        <div class="step-icon">🔬</div>
+                        <div class="step-number">1</div>
+                        <h3>Test Execution</h3>
+                        <p>We execute test scenarios against products, capturing raw results with timestamps and screenshots.</p>
+                    </div>
+                    <div class="process-arrow">→</div>
+                    <div class="process-step">
+                        <div class="step-icon">📋</div>
+                        <div class="step-number">2</div>
+                        <h3>Internal Review</h3>
+                        <p>Our team reviews results for accuracy, flags anomalies, and prepares preliminary findings.</p>
+                    </div>
+                    <div class="process-arrow">→</div>
+                    <div class="process-step">
+                        <div class="step-icon">💬</div>
+                        <div class="step-number">3</div>
+                        <h3>Vendor Feedback</h3>
+                        <p>Results are shared with vendors for review. All communications are logged transparently.</p>
+                    </div>
+                    <div class="process-arrow">→</div>
+                    <div class="process-step">
+                        <div class="step-icon">📊</div>
+                        <div class="step-number">4</div>
+                        <h3>Publication</h3>
+                        <p>Final results published with complete audit trail, including any vendor responses.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Evaluations List -->
+        <section class="evaluations" id="evaluations">
+            <div class="container">
+                <h2>Evaluation Transparency Records</h2>
+                <p class="section-subtitle">Click on any evaluation to see the complete data journey and communication history.</p>
+                
+                <div class="evaluation-grid" id="evaluation-grid">
+                    <!-- Evaluations loaded dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Evaluation Detail Modal/Expanded View -->
+        <section class="evaluation-detail" id="evaluation-detail" style="display: none;">
+            <div class="container">
+                <button class="back-btn" onclick="closeEvaluationDetail()">← Back to Evaluations</button>
+                
+                <div class="detail-header">
+                    <h2 id="detail-title">Evaluation Title</h2>
+                    <div class="detail-meta">
+                        <span class="badge" id="detail-status">Published</span>
+                        <span class="detail-date" id="detail-date">August-September 2025</span>
+                    </div>
+                </div>
+
+                <!-- Data Journey Timeline -->
+                <div class="timeline-section">
+                    <h3>📍 Data Journey Timeline</h3>
+                    <div class="timeline" id="timeline-container">
+                        <!-- Timeline events loaded dynamically -->
+                    </div>
+                </div>
+
+                <!-- Communication Log -->
+                <div class="communications-section">
+                    <h3>💬 Vendor Communication Log</h3>
+                    <p class="section-note">All communications between Artifact Security and the vendor, with appropriate redactions for privacy.</p>
+                    <div class="communications-list" id="communications-container">
+                        <!-- Communications loaded dynamically -->
+                    </div>
+                </div>
+
+                <!-- Evidence & Artifacts -->
+                <div class="evidence-section">
+                    <h3>📎 Evidence & Artifacts</h3>
+                    <div class="evidence-grid" id="evidence-container">
+                        <!-- Evidence loaded dynamically -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Methodology Section -->
+        <section class="methodology" id="methodology">
+            <div class="container">
+                <h2>Our Commitment to Transparency</h2>
+                <div class="commitment-grid">
+                    <div class="commitment-card">
+                        <div class="commitment-icon">🔐</div>
+                        <h3>Immutable Records</h3>
+                        <p>All data is version-controlled in Git. Every change is tracked and cannot be silently modified.</p>
+                    </div>
+                    <div class="commitment-card">
+                        <div class="commitment-icon">⏱️</div>
+                        <h3>Timestamped Evidence</h3>
+                        <p>Screenshots and results include timestamps. File hashes are recorded for verification.</p>
+                    </div>
+                    <div class="commitment-card">
+                        <div class="commitment-icon">🤝</div>
+                        <h3>Fair Feedback Process</h3>
+                        <p>Vendors receive preliminary results and have time to respond before publication.</p>
+                    </div>
+                    <div class="commitment-card">
+                        <div class="commitment-icon">📖</div>
+                        <h3>Open Documentation</h3>
+                        <p>Our methodology, test scenarios, and raw results are publicly available for scrutiny.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <strong>Artifact Security</strong>
+                    <p>Independent Security Testing & Evaluation</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://www.artifactsecurity.co.uk/evaluations" target="_blank">Methodology</a>
+                    <a href="https://www.artifactsecurity.co.uk/contact" target="_blank">Contact</a>
+                    <a href="https://github.com/Artifact-Security/Scam-Phishing-Product-Evaluations" target="_blank">GitHub</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Artifact Security. Transparency builds trust.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

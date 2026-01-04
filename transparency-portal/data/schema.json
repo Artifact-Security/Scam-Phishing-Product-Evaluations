@@ -1,0 +1,177 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Artifact Security Evaluation Transparency Record",
+  "description": "Schema for documenting the complete transparency record of a security product evaluation",
+  "type": "object",
+  "required": ["id", "title", "vendor", "period", "status", "timeline", "communications"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier for the evaluation (e.g., '2025-aug-sep-mcafee')",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "description": "Human-readable evaluation title"
+    },
+    "vendor": {
+      "type": "object",
+      "required": ["name", "product"],
+      "properties": {
+        "name": { "type": "string" },
+        "product": { "type": "string" },
+        "version": { "type": "string" }
+      }
+    },
+    "period": {
+      "type": "object",
+      "required": ["start", "end", "display"],
+      "properties": {
+        "start": { "type": "string", "format": "date" },
+        "end": { "type": "string", "format": "date" },
+        "display": { "type": "string" }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["pending", "in-progress", "vendor-feedback", "published"],
+      "description": "Current status of the evaluation"
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "totalScenarios": { "type": "integer" },
+        "scenarioCategories": { "type": "integer" },
+        "feedbackDays": { "type": "integer" },
+        "disputesRaised": { "type": "integer" },
+        "disputesResolved": { "type": "integer" }
+      }
+    },
+    "methodology": {
+      "type": "object",
+      "properties": {
+        "document": { "type": "string", "format": "uri" },
+        "version": { "type": "string" },
+        "testTypes": { 
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "description": "Ordered list of events in the data journey",
+      "items": {
+        "type": "object",
+        "required": ["id", "date", "stage", "title", "description", "status"],
+        "properties": {
+          "id": { "type": "string" },
+          "date": { "type": "string", "format": "date-time" },
+          "stage": {
+            "type": "string",
+            "enum": ["setup", "execution", "review", "compilation", "vendor-outreach", "vendor-feedback", "feedback-close", "publication"]
+          },
+          "title": { "type": "string" },
+          "description": { "type": "string" },
+          "status": {
+            "type": "string",
+            "enum": ["pending", "in-progress", "completed"]
+          },
+          "actor": { "type": "string" },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string" },
+                "name": { "type": "string" },
+                "description": { "type": "string" },
+                "hash": { "type": "string" }
+              }
+            }
+          },
+          "publicNotes": { "type": "string" },
+          "communicationRef": { "type": "string" }
+        }
+      }
+    },
+    "communications": {
+      "type": "array",
+      "description": "All communications between lab and vendor",
+      "items": {
+        "type": "object",
+        "required": ["id", "date", "direction", "from", "to", "channel", "subject", "summary"],
+        "properties": {
+          "id": { "type": "string" },
+          "date": { "type": "string", "format": "date-time" },
+          "direction": {
+            "type": "string",
+            "enum": ["inbound", "outbound", "both"]
+          },
+          "from": {
+            "type": "object",
+            "properties": {
+              "organization": { "type": "string" },
+              "role": { "type": "string" }
+            }
+          },
+          "to": {
+            "type": "object",
+            "properties": {
+              "organization": { "type": "string" },
+              "role": { "type": "string" }
+            }
+          },
+          "channel": {
+            "type": "string",
+            "enum": ["email", "call", "meeting", "portal", "letter"]
+          },
+          "subject": { "type": "string" },
+          "summary": { "type": "string" },
+          "attachments": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "publicNotes": { "type": "string" }
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "description": "All evidence files and folders",
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "path"],
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "type": "string" },
+          "path": { "type": "string" },
+          "hash": { "type": ["string", "null"] },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "vendorResponse": {
+      "type": "object",
+      "properties": {
+        "included": { "type": "boolean" },
+        "summary": { "type": "string" },
+        "feedbackReceived": { "type": "boolean" },
+        "disputesResolved": { "type": "boolean" }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "createdAt": { "type": "string", "format": "date-time" },
+        "publishedAt": { "type": "string", "format": "date-time" },
+        "lastUpdated": { "type": "string", "format": "date-time" },
+        "version": { "type": "string" },
+        "authors": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}
